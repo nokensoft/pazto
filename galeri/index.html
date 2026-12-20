@@ -109,18 +109,26 @@ tailwind.config = {
   </div>
 </section>
 </main>
-<footer class="bg-char-dark text-white/70">
-  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14 grid gap-10 md:grid-cols-4">
-    <div class="md:col-span-2">
-      <a href="../" class="flex items-center gap-3">
-        <img src="../assets/img/logo.svg" alt="" class="h-14 w-14">
-        <span class="leading-none">
-          <span class="block font-brand font-medium text-white tracking-[0.35em] text-2xl">PAZTO</span>
-          <span class="block text-gold text-xs tracking-wider mt-1">~ Specialty Coffee ~</span>
-        </span>
-      </a>
-      <p class="mt-5 max-w-md">Kopi spesialti, minuman racikan, dan makanan hangat di <span x-text="$store.site.s('kota','Timika')"></span>. Tempat santai untuk ngobrol, kerja, atau sekadar menikmati secangkir kopi.</p>
-      <div class="mt-6">
+<footer class="bg-char-dark text-white/70 text-center">
+  <div class="max-w-4xl mx-auto px-5 lg:px-8 py-14 flex flex-col items-center">
+    <a href="../" class="flex items-center gap-3">
+      <img src="../assets/img/logo.svg" alt="" class="h-14 w-14">
+      <span class="leading-none text-left">
+        <span class="block font-brand font-medium text-white tracking-[0.35em] text-2xl">PAZTO</span>
+        <span class="block text-gold text-xs tracking-wider mt-1">~ Specialty Coffee ~</span>
+      </span>
+    </a>
+    <p class="mt-5 max-w-xl">Kopi spesialti, minuman racikan, dan makanan hangat di <span x-text="$store.site.s('kota','Timika')"></span>. Tempat santai untuk ngobrol, kerja, atau sekadar menikmati secangkir kopi.</p>
+    <nav class="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 font-extrabold text-white/85" aria-label="Footer">
+      <a href="../" class="hover:text-gold">Beranda</a><a href="../menu/" class="hover:text-gold">Menu</a><a href="../tentang/" class="hover:text-gold">Tentang</a><a href="../galeri/" class="hover:text-gold">Galeri</a><a href="../kontak/" class="hover:text-gold">Kontak</a>
+      <a href="../links/" class="hover:text-gold">Semua Link</a>
+    </nav>
+    <div class="mt-8 flex flex-col sm:flex-row flex-wrap justify-center gap-x-8 gap-y-3">
+      <p class="flex items-center justify-center gap-2"><i class="fa-solid fa-location-dot text-gold"></i><span x-text="$store.site.s('alamat','Timika, Papua Tengah')"></span></p>
+      <p class="flex items-center justify-center gap-2"><i class="fa-regular fa-clock text-gold"></i><span x-text="$store.site.s('jam_buka')"></span></p>
+      <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 text-gold font-extrabold hover:underline"><i class="fa-solid fa-star"></i> Beri ulasan di Google</a>
+    </div>
+    <div class="mt-8 flex justify-center">
 <div class="flex gap-3">
   <template x-if="$store.site.s('instagram')"><a :href="$store.site.s('instagram')" target="_blank" rel="noopener" class="social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></template>
   <template x-if="$store.site.s('tiktok')"><a :href="$store.site.s('tiktok')" target="_blank" rel="noopener" class="social" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></template>
@@ -130,31 +138,14 @@ tailwind.config = {
   <a :href="$store.site.s('google_maps')" target="_blank" rel="noopener" class="social" aria-label="Google Maps"><i class="fa-solid fa-location-dot"></i></a>
 </div>
 </div>
-    </div>
-    <div>
-      <h3 class="font-display text-white text-lg mb-4">Jelajahi</h3>
-      <ul class="space-y-2">
-        <li><a href="../" class="hover:text-gold">Beranda</a></li><li><a href="../menu/" class="hover:text-gold">Menu</a></li><li><a href="../tentang/" class="hover:text-gold">Tentang</a></li><li><a href="../galeri/" class="hover:text-gold">Galeri</a></li><li><a href="../kontak/" class="hover:text-gold">Kontak</a></li>
-        <li><a href="../links/" class="hover:text-gold">Semua Link</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3 class="font-display text-white text-lg mb-4">Kunjungi Kami</h3>
-      <p class="flex gap-3"><i class="fa-solid fa-location-dot text-gold mt-1"></i><span x-text="$store.site.s('alamat','Timika, Papua Tengah')"></span></p>
-      <p class="flex gap-3 mt-3"><i class="fa-regular fa-clock text-gold mt-1"></i><span x-text="$store.site.s('jam_buka')"></span></p>
-      <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-5 text-gold font-extrabold hover:underline"><i class="fa-solid fa-star"></i> Beri ulasan di Google</a>
-    </div>
   </div>
   <div class="border-t border-white/10">
-    <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-5 pb-24 md:pb-5 md:pr-24 text-sm flex flex-col md:flex-row gap-3 justify-between md:items-end">
-      <div>
-        <p>&copy; <span x-text="new Date().getFullYear()"></span> Pazto Specialty Coffee. Semua hak dilindungi.</p>
-        <p class="mt-1.5 flex items-center gap-2">Powered by
-          <a href="https://nokensoft.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 font-extrabold text-white/90 hover:text-[#29B6F6]">
-            <img src="../assets/img/nokensoft-logo.png" alt="Logo Nokensoft" class="h-5 w-auto" width="19" height="20" loading="lazy">Nokensoft.com</a>
-        </p>
-      </div>
-      <p>Dibuat dengan <i class="fa-solid fa-heart text-gold"></i> untuk pecinta kopi</p>
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 pt-5 pb-24 md:pb-6 text-sm flex flex-col items-center gap-1.5">
+      <p>&copy; <span x-text="new Date().getFullYear()"></span> Pazto Specialty Coffee. Semua hak dilindungi.</p>
+      <p class="flex items-center justify-center gap-2">Powered by
+        <a href="https://nokensoft.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 font-extrabold text-white/90 hover:text-[#29B6F6]">
+          <img src="../assets/img/nokensoft-logo.png" alt="Logo Nokensoft" class="h-5 w-auto" width="19" height="20" loading="lazy">Nokensoft.com</a>
+      </p>
     </div>
   </div>
 </footer>
