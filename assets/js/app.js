@@ -3,6 +3,9 @@
  * Data utama dibaca dari Google Sheet "00 Control Panel - Pazto Website".
  * Jika sheet tidak bisa dibaca (belum dibagikan / offline), website memakai data cadangan di folder /data.
  */
+// Akar website (folder tempat index.html utama), dihitung dari lokasi file ini
+const PAZTO_ROOT = (document.currentScript && document.currentScript.src || location.href).replace(/assets\/js\/app\.js.*$/, '');
+
 const PAZTO_CONFIG = {
   sheetId: '1mWu1mGqSoaHMc8NkjXPR9v1yQ9_NZe-xI_EMXnfG_g8',
   fallback: {
@@ -90,8 +93,9 @@ document.addEventListener('alpine:init', () => {
       return n ? `https://wa.me/${n}?text=${encodeURIComponent(text)}` : '';
     },
     rupiah, shortK,
+    asset(p) { if (!p) return null; return /^(https?:|data:|\.\.?\/|\/)/.test(p) ? p : PAZTO_ROOT + p; },
     async init() {
-      const local = async p => (await fetch(p)).json();
+      const local = async p => (await fetch(PAZTO_ROOT + p)).json();
       try {
         const [s, m, p] = await Promise.all([local(PAZTO_CONFIG.fallback.settings), local(PAZTO_CONFIG.fallback.menu), local(PAZTO_CONFIG.fallback.promo)]);
         this.settings = s; this.menu = normalizeMenu(m); this.promo = p;

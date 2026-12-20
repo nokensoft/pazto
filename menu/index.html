@@ -3,14 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Menu — Pazto Specialty Coffee</title>
-<meta name="description" content="Menu lengkap Pazto Specialty Coffee Timika: signature, classic coffee, artisan, manual brew, matcha, tea, mocktail, main course, dan pizza.">
+<title>Menu & Harga | Pazto Specialty Coffee Timika</title>
+<meta name="description" content="Daftar menu dan harga Pazto Specialty Coffee Timika: signature, classic coffee, artisan, manual brew, matcha, tea, mocktail, main course, dan pizza.">
 <meta name="theme-color" content="#3A3638">
-<meta property="og:title" content="Menu — Pazto Specialty Coffee">
-<meta property="og:description" content="Menu lengkap Pazto Specialty Coffee Timika: signature, classic coffee, artisan, manual brew, matcha, tea, mocktail, main course, dan pizza.">
-<meta property="og:image" content="https://nokensoft.github.io/pazto/assets/img/og-image.jpg">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Pazto Specialty Coffee">
+<link rel="canonical" href="https://nokensoft.github.io/pazto/menu/">
+<meta property="og:site_name" content="Pazto Specialty Coffee">
+<meta property="og:locale" content="id_ID">
 <meta property="og:type" content="website">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:url" content="https://nokensoft.github.io/pazto/menu/">
+<meta property="og:title" content="Menu & Harga | Pazto Specialty Coffee Timika">
+<meta property="og:description" content="Daftar menu dan harga Pazto Specialty Coffee Timika: signature, classic coffee, artisan, manual brew, matcha, tea, mocktail, main course, dan pizza.">
+<meta property="og:image" content="https://nokensoft.github.io/pazto/assets/img/og-menu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Menu & Harga | Pazto Specialty Coffee Timika">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Menu & Harga | Pazto Specialty Coffee Timika">
+<meta name="twitter:description" content="Daftar menu dan harga Pazto Specialty Coffee Timika: signature, classic coffee, artisan, manual brew, matcha, tea, mocktail, main course, dan pizza.">
+<meta name="twitter:image" content="https://nokensoft.github.io/pazto/assets/img/og-menu.jpg">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -33,9 +47,9 @@ tailwind.config = {
   },
 };
 </script>
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/style.css">
 <script defer src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/js/all.min.js"></script>
-<script src="assets/js/app.js"></script>
+<script src="../assets/js/app.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
 </head>
 <body class="bg-cream text-char font-sans antialiased" x-data>
@@ -44,29 +58,29 @@ tailwind.config = {
   :class="scrolled ? 'is-scrolled bg-char-dark/95 shadow-lg backdrop-blur' : 'bg-char-dark/80 backdrop-blur-sm'"
   class="fixed inset-x-0 top-0 z-50 transition-colors duration-300">
   <div class="max-w-7xl mx-auto px-5 lg:px-8 h-16 lg:h-20 flex items-center justify-between">
-    <a href="index.html" class="flex items-center gap-3" aria-label="Pazto Specialty Coffee">
-      <img src="assets/img/logo.svg" alt="" class="h-10 w-10 lg:h-12 lg:w-12">
+    <a href="../" class="flex items-center gap-3" aria-label="Pazto Specialty Coffee">
+      <img src="../assets/img/logo.svg" alt="" class="h-10 w-10 lg:h-12 lg:w-12">
       <span class="leading-none">
         <span class="block font-brand font-medium text-white tracking-[0.35em] text-lg lg:text-xl">PAZTO</span>
         <span class="block text-gold text-[10px] lg:text-xs tracking-wider mt-1">Specialty Coffee</span>
       </span>
     </a>
-    <nav class="hidden md:flex items-center gap-8 font-extrabold text-sm uppercase tracking-wider"><a href="index.html" class="nav-link text-white/80 hover:text-gold">Beranda</a><a href="menu.html" class="nav-link text-gold">Menu</a><a href="tentang.html" class="nav-link text-white/80 hover:text-gold">Tentang</a><a href="galeri.html" class="nav-link text-white/80 hover:text-gold">Galeri</a><a href="kontak.html" class="nav-link text-white/80 hover:text-gold">Kontak</a></nav>
+    <nav class="hidden md:flex items-center gap-8 font-extrabold text-sm uppercase tracking-wider"><a href="../" class="nav-link text-white/80 hover:text-gold">Beranda</a><a href="../menu/" class="nav-link text-gold">Menu</a><a href="../tentang/" class="nav-link text-white/80 hover:text-gold">Tentang</a><a href="../galeri/" class="nav-link text-white/80 hover:text-gold">Galeri</a><a href="../kontak/" class="nav-link text-white/80 hover:text-gold">Kontak</a></nav>
     <div class="hidden md:block">
-      <a href="menu.html" class="btn-gold text-sm"><i class="fa-solid fa-mug-hot"></i> Lihat Menu</a>
+      <a href="../menu/" class="btn-gold text-sm"><i class="fa-solid fa-mug-hot"></i> Lihat Menu</a>
     </div>
     <button @click="open = !open" class="md:hidden text-white text-2xl w-10 h-10" aria-label="Buka menu">
       <span x-show="!open"><i class="fa-solid fa-bars"></i></span><span x-show="open" x-cloak><i class="fa-solid fa-xmark"></i></span>
     </button>
   </div>
   <div x-show="open" x-transition.opacity @click.outside="open = false" class="md:hidden bg-char-dark px-6 pb-6" x-cloak>
-    <a href="index.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Beranda</a><a href="menu.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-gold">Menu</a><a href="tentang.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Tentang</a><a href="galeri.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Galeri</a><a href="kontak.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Kontak</a>
-    <a href="menu.html" class="btn-gold w-full justify-center mt-5"><i class="fa-solid fa-mug-hot"></i> Lihat Menu</a>
+    <a href="../" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Beranda</a><a href="../menu/" class="block py-3 text-lg font-extrabold border-b border-white/10 text-gold">Menu</a><a href="../tentang/" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Tentang</a><a href="../galeri/" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Galeri</a><a href="../kontak/" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Kontak</a>
+    <a href="../menu/" class="btn-gold w-full justify-center mt-5"><i class="fa-solid fa-mug-hot"></i> Lihat Menu</a>
   </div>
 </header>
 <main>
 <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-28 bg-char-dark overflow-hidden">
-  <img src="assets/img/menu-boards.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-30">
+  <img src="../assets/img/menu-boards.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-30">
   <div class="absolute inset-0 bg-gradient-to-t from-char-dark via-char-dark/60 to-transparent"></div>
   <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
     <span class="pill">Beverage &amp; Food</span>
@@ -103,7 +117,7 @@ tailwind.config = {
           <ul class="mt-5 divide-y divide-cream-dark">
             <template x-for="m in g.items" :key="m.nama">
               <li class="py-3 flex gap-4 items-center">
-                <button x-show="m.gambar" @click="zoom = m" class="shrink-0 w-14 h-14 rounded-xl overflow-hidden"><img :src="m.gambar" :alt="m.nama" class="w-full h-full object-cover" loading="lazy"></button>
+                <button x-show="m.gambar" @click="zoom = m" class="shrink-0 w-14 h-14 rounded-xl overflow-hidden"><img :src="$store.site.asset(m.gambar)" :alt="m.nama" class="w-full h-full object-cover" loading="lazy"></button>
                 <div class="flex-1 min-w-0">
                   <p class="font-extrabold leading-tight"><span x-text="m.nama"></span> <i x-show="m.unggulan" class="fa-solid fa-star text-gold text-xs"></i></p>
                   <p x-show="m.deskripsi" class="text-sm text-char-light mt-0.5" x-text="m.deskripsi"></p>
@@ -123,15 +137,15 @@ tailwind.config = {
     <div class="mt-14 text-center">
       <p class="text-char-light">Mau lihat menu cetak kami?</p>
       <div class="flex flex-wrap justify-center gap-3 mt-4">
-        <button @click="zoom = { nama: 'Beverage Menu', gambar: 'assets/img/menu-beverage.jpg' }" class="btn-dark"><i class="fa-solid fa-mug-saucer"></i> Beverage Menu</button>
-        <button @click="zoom = { nama: 'Main Course', gambar: 'assets/img/menu-food.jpg' }" class="btn-dark"><i class="fa-solid fa-utensils"></i> Food Menu</button>
+        <button @click="zoom = { nama: 'Beverage Menu', gambar: '../assets/img/menu-beverage.jpg' }" class="btn-dark"><i class="fa-solid fa-mug-saucer"></i> Beverage Menu</button>
+        <button @click="zoom = { nama: 'Main Course', gambar: '../assets/img/menu-food.jpg' }" class="btn-dark"><i class="fa-solid fa-utensils"></i> Food Menu</button>
       </div>
     </div>
   </div>
 
   <div x-show="zoom" x-transition.opacity @keydown.escape.window="zoom = null" @click="zoom = null" class="fixed inset-0 z-[60] bg-black/85 flex items-center justify-center p-5" x-cloak>
     <figure class="max-w-3xl w-full" @click.stop>
-      <img :src="zoom && zoom.gambar" :alt="zoom && zoom.nama" class="w-full max-h-[80vh] object-contain rounded-2xl">
+      <img :src="zoom && $store.site.asset(zoom.gambar)" :alt="zoom && zoom.nama" class="w-full max-h-[80vh] object-contain rounded-2xl">
       <figcaption class="text-white text-center font-extrabold mt-3" x-text="zoom && zoom.nama"></figcaption>
     </figure>
     <button @click="zoom = null" class="absolute top-5 right-5 text-white text-3xl" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button>
@@ -142,8 +156,8 @@ tailwind.config = {
 <footer class="bg-char-dark text-white/70">
   <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14 grid gap-10 md:grid-cols-4">
     <div class="md:col-span-2">
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="assets/img/logo.svg" alt="" class="h-14 w-14">
+      <a href="../" class="flex items-center gap-3">
+        <img src="../assets/img/logo.svg" alt="" class="h-14 w-14">
         <span class="leading-none">
           <span class="block font-brand font-medium text-white tracking-[0.35em] text-2xl">PAZTO</span>
           <span class="block text-gold text-xs tracking-wider mt-1">~ Specialty Coffee ~</span>
@@ -164,8 +178,8 @@ tailwind.config = {
     <div>
       <h3 class="font-display text-white text-lg mb-4">Jelajahi</h3>
       <ul class="space-y-2">
-        <li><a href="index.html" class="hover:text-gold">Beranda</a></li><li><a href="menu.html" class="hover:text-gold">Menu</a></li><li><a href="tentang.html" class="hover:text-gold">Tentang</a></li><li><a href="galeri.html" class="hover:text-gold">Galeri</a></li><li><a href="kontak.html" class="hover:text-gold">Kontak</a></li>
-        <li><a href="links.html" class="hover:text-gold">Semua Link</a></li>
+        <li><a href="../" class="hover:text-gold">Beranda</a></li><li><a href="../menu/" class="hover:text-gold">Menu</a></li><li><a href="../tentang/" class="hover:text-gold">Tentang</a></li><li><a href="../galeri/" class="hover:text-gold">Galeri</a></li><li><a href="../kontak/" class="hover:text-gold">Kontak</a></li>
+        <li><a href="../links/" class="hover:text-gold">Semua Link</a></li>
       </ul>
     </div>
     <div>
