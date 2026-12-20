@@ -202,11 +202,11 @@ tailwind.config = {
 <section class="pb-20 lg:pb-28">
   <div class="max-w-5xl mx-auto px-5 lg:px-8">
     <div class="bg-white rounded-[2rem] p-8 lg:p-12 grid md:grid-cols-[auto,1fr,auto] gap-8 items-center shadow-sm border border-cream-dark">
-      <div class="w-20 h-20 rounded-2xl bg-cream flex items-center justify-center text-4xl"><i class="fa-brands fa-google" style="color:#4285F4"></i></div>
+      <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="block bg-white rounded-2xl border-2 border-cream-dark p-2 w-36 mx-auto md:mx-0"><img :src="$store.site.s('google_review_qr','assets/img/qr-google-review.png')" alt="QR code Google Review Pazto" class="w-full"><p class="text-[11px] font-extrabold text-center text-char-light mt-1"><i class="fa-brands fa-google"></i> Scan untuk review</p></a>
       <div>
         <div class="text-gold text-xl"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-        <h2 class="font-display text-2xl lg:text-3xl mt-2">Suka dengan Pazto?</h2>
-        <p class="text-char-light mt-1">Bantu kami dengan ulasan di Google. Ulasanmu sangat berarti bagi kami dan membantu pecinta kopi lain menemukan Pazto.</p>
+        <h2 class="font-display text-2xl lg:text-3xl mt-2">Bantu Kami dengan Google Review</h2>
+        <p class="text-char-light mt-1">Scan QR code ini atau klik tombol Tulis Ulasan. Ulasanmu sangat berarti bagi kami dan membantu pecinta kopi lain menemukan Pazto.</p>
       </div>
       <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="btn-gold whitespace-nowrap"><i class="fa-solid fa-pen"></i> Tulis Ulasan</a>
     </div>

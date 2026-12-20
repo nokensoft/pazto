@@ -59,6 +59,7 @@ tailwind.config = {
       <template x-if="$store.site.s('gofood')"><a :href="$store.site.s('gofood')" target="_blank" rel="noopener" class="link-row"><i class="fa-solid fa-motorcycle"></i><span>Pesan via GoFood</span></a></template>
       <template x-if="$store.site.s('grabfood')"><a :href="$store.site.s('grabfood')" target="_blank" rel="noopener" class="link-row"><i class="fa-solid fa-motorcycle"></i><span>Pesan via GrabFood</span></a></template>
     </div>
+    <div class="mt-8 bg-white rounded-2xl p-4 inline-block"><img :src="$store.site.s('google_review_qr','assets/img/qr-google-review.png')" alt="QR code Google Review Pazto" class="w-40"><p class="text-char font-extrabold text-sm mt-1"><i class="fa-brands fa-google"></i> Scan untuk review</p></div>
     <p class="text-white/40 text-sm mt-10"><i class="fa-regular fa-clock"></i> <span x-text="$store.site.s('jam_buka')"></span></p>
   </div>
 </main>
