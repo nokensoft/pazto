@@ -1,0 +1,562 @@
+[
+ {
+  "kategori": "Signature",
+  "nama": "Pazto Dreamy",
+  "hot": "",
+  "iced": "",
+  "harga": 45,
+  "deskripsi": "Racikan khas Pazto yang creamy dengan taburan kayu manis.",
+  "gambar": "assets/img/menu/pazto-dreamy.jpg",
+  "unggulan": true
+ },
+ {
+  "kategori": "Signature",
+  "nama": "Creamy Brulee",
+  "hot": "",
+  "iced": "",
+  "harga": 45,
+  "deskripsi": "Kopi susu lembut dengan sentuhan karamel brulee.",
+  "gambar": "",
+  "unggulan": true
+ },
+ {
+  "kategori": "Signature",
+  "nama": "Sedjoli",
+  "hot": "",
+  "iced": "",
+  "harga": 45,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Signature",
+  "nama": "Mixology",
+  "hot": "",
+  "iced": "",
+  "harga": 42,
+  "deskripsi": "",
+  "gambar": "assets/img/menu/mixology.jpg",
+  "unggulan": true
+ },
+ {
+  "kategori": "Signature",
+  "nama": "Pistachio Latte",
+  "hot": "",
+  "iced": "",
+  "harga": 45,
+  "deskripsi": "Latte dengan rasa pistachio yang gurih manis.",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Classic Coffee",
+  "nama": "Long Black",
+  "hot": 33,
+  "iced": 35,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "assets/img/menu/long-black.jpg",
+  "unggulan": false
+ },
+ {
+  "kategori": "Classic Coffee",
+  "nama": "Coffee Milk",
+  "hot": 38,
+  "iced": 40,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Classic Coffee",
+  "nama": "Cafe Latte",
+  "hot": 39,
+  "iced": 40,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "assets/img/menu/cafe-latte.jpg",
+  "unggulan": true
+ },
+ {
+  "kategori": "Classic Coffee",
+  "nama": "Cappucino",
+  "hot": 39,
+  "iced": 40,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Classic Coffee",
+  "nama": "Moccacino",
+  "hot": 39,
+  "iced": 40,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Artisan",
+  "nama": "Brown Sugar Coffee",
+  "hot": 37,
+  "iced": 39,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Artisan",
+  "nama": "Butterscotch",
+  "hot": 37,
+  "iced": 39,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Artisan",
+  "nama": "Caramel Machiato",
+  "hot": 37,
+  "iced": 39,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Artisan",
+  "nama": "Dirty Latte",
+  "hot": "",
+  "iced": 39,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "assets/img/menu/dirty-latte.jpg",
+  "unggulan": true
+ },
+ {
+  "kategori": "Artisan",
+  "nama": "Cold White",
+  "hot": "",
+  "iced": 45,
+  "harga": "",
+  "deskripsi": "Kopi susu botol siap bawa pulang.",
+  "gambar": "assets/img/menu/cold-white.jpg",
+  "unggulan": true
+ },
+ {
+  "kategori": "Artisan",
+  "nama": "Cold Brew",
+  "hot": "",
+  "iced": 45,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Artisan",
+  "nama": "Mont Blanc",
+  "hot": "",
+  "iced": 43,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Manual Brew",
+  "nama": "V60",
+  "hot": "",
+  "iced": "",
+  "harga": 39,
+  "deskripsi": "Seduh manual dari biji kopi Nusantara pilihan.",
+  "gambar": "assets/img/menu/v60.jpg",
+  "unggulan": true
+ },
+ {
+  "kategori": "Manual Brew",
+  "nama": "Japanese",
+  "hot": "",
+  "iced": "",
+  "harga": 39,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Manual Brew",
+  "nama": "Aeropress",
+  "hot": "",
+  "iced": "",
+  "harga": 39,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Manual Brew",
+  "nama": "Cold Drip",
+  "hot": "",
+  "iced": "",
+  "harga": 39,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Matcha",
+  "nama": "Matcha Pazto",
+  "hot": "",
+  "iced": 45,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Matcha",
+  "nama": "Matcha Latte",
+  "hot": 36,
+  "iced": 39,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Matcha",
+  "nama": "Dirty Matcha",
+  "hot": "",
+  "iced": 42,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Matcha",
+  "nama": "Matcha Chio",
+  "hot": 42,
+  "iced": 45,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Matcha",
+  "nama": "Sakura Matcha",
+  "hot": "",
+  "iced": 39,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Matcha",
+  "nama": "Matcha Berry",
+  "hot": "",
+  "iced": 39,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Sweet Based",
+  "nama": "Pazto Smoothies",
+  "hot": "",
+  "iced": 42,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Sweet Based",
+  "nama": "Midnight Cookies",
+  "hot": "",
+  "iced": 42,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Sweet Based",
+  "nama": "Chocolate Caramel",
+  "hot": 35,
+  "iced": 35,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Sweet Based",
+  "nama": "Chocolate Hazelnut",
+  "hot": 35,
+  "iced": 35,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Sweet Based",
+  "nama": "Choco Dubai",
+  "hot": 35,
+  "iced": 35,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Sweet Based",
+  "nama": "Taro",
+  "hot": 35,
+  "iced": 35,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Sweet Based",
+  "nama": "Strawberry",
+  "hot": "",
+  "iced": 35,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Sweet Based",
+  "nama": "Salted Caramel",
+  "hot": "",
+  "iced": 35,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Sweet Based",
+  "nama": "Orange Candy",
+  "hot": "",
+  "iced": 38,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Tea Based",
+  "nama": "Sakura Tea",
+  "hot": 35,
+  "iced": 38,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Tea Based",
+  "nama": "Mix Berry Tea",
+  "hot": 35,
+  "iced": 38,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Tea Based",
+  "nama": "Jasmine Tea",
+  "hot": 35,
+  "iced": 38,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Tea Based",
+  "nama": "Rose Tea",
+  "hot": 35,
+  "iced": 38,
+  "harga": "",
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Mocktail",
+  "nama": "Sakura",
+  "hot": "",
+  "iced": "",
+  "harga": 38,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Mocktail",
+  "nama": "Elder Flower",
+  "hot": "",
+  "iced": "",
+  "harga": 38,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Mocktail",
+  "nama": "Jasmine",
+  "hot": "",
+  "iced": "",
+  "harga": 38,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Mocktail",
+  "nama": "Rose",
+  "hot": "",
+  "iced": "",
+  "harga": 38,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Main Course",
+  "nama": "Beef Bulgogi",
+  "hot": "",
+  "iced": "",
+  "harga": 49,
+  "deskripsi": "Nasi, daging sapi bulgogi, telur mata sapi, dan sayur segar.",
+  "gambar": "assets/img/menu/beef-bulgogi.jpg",
+  "unggulan": true
+ },
+ {
+  "kategori": "Main Course",
+  "nama": "Chicken Teriyaki",
+  "hot": "",
+  "iced": "",
+  "harga": 45,
+  "deskripsi": "Nasi, ayam teriyaki, telur, dan timun segar.",
+  "gambar": "assets/img/menu/teriyaki.jpg",
+  "unggulan": false
+ },
+ {
+  "kategori": "Main Course",
+  "nama": "Matah",
+  "hot": "",
+  "iced": "",
+  "harga": 45,
+  "deskripsi": "Nasi dengan ayam sambal matah khas Bali.",
+  "gambar": "assets/img/menu/matah.jpg",
+  "unggulan": false
+ },
+ {
+  "kategori": "Main Course",
+  "nama": "Nasi Goreng Ayam Suwir",
+  "hot": "",
+  "iced": "",
+  "harga": 38,
+  "deskripsi": "Nasi goreng ayam suwir dengan kerupuk dan telur.",
+  "gambar": "assets/img/menu/nasi-goreng-ayam.jpg",
+  "unggulan": false
+ },
+ {
+  "kategori": "Main Course",
+  "nama": "Nasi Goreng Sosis",
+  "hot": "",
+  "iced": "",
+  "harga": 38,
+  "deskripsi": "Nasi goreng sosis dengan kerupuk dan telur.",
+  "gambar": "assets/img/menu/nasi-goreng-sosis.jpg",
+  "unggulan": false
+ },
+ {
+  "kategori": "Custard",
+  "nama": "Custard Caramel",
+  "hot": "",
+  "iced": "",
+  "harga": 45,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Custard",
+  "nama": "Brulee",
+  "hot": "",
+  "iced": "",
+  "harga": 45,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Like Bite",
+  "nama": "French Toast",
+  "hot": "",
+  "iced": "",
+  "harga": 29,
+  "deskripsi": "Roti panggang tebal dengan saus matcha dan cokelat.",
+  "gambar": "assets/img/menu/french-toast.jpg",
+  "unggulan": false
+ },
+ {
+  "kategori": "Like Bite",
+  "nama": "Mix Platter",
+  "hot": "",
+  "iced": "",
+  "harga": 45,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Like Bite",
+  "nama": "French Fries",
+  "hot": "",
+  "iced": "",
+  "harga": 29,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ },
+ {
+  "kategori": "Pizza Lodenta",
+  "nama": "1 Pan Pizza (8 slice)",
+  "hot": "",
+  "iced": "",
+  "harga": 95,
+  "deskripsi": "Pizza mozzarella dan jamur, dipotong 8.",
+  "gambar": "assets/img/menu/pizza.jpg",
+  "unggulan": true
+ },
+ {
+  "kategori": "Pizza Lodenta",
+  "nama": "1 Slice Pizza",
+  "hot": "",
+  "iced": "",
+  "harga": 15,
+  "deskripsi": "",
+  "gambar": "",
+  "unggulan": false
+ }
+]

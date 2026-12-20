@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pazto Specialty Coffee — Timika</title>
+<meta name="description" content="Pazto Specialty Coffee di Timika: kopi spesialti, manual brew, matcha, mocktail, dan makanan. Lihat menu, lokasi, dan beri ulasan di Google.">
+<meta name="theme-color" content="#3A3638">
+<meta property="og:title" content="Pazto Specialty Coffee — Timika">
+<meta property="og:description" content="Pazto Specialty Coffee di Timika: kopi spesialti, manual brew, matcha, mocktail, dan makanan. Lihat menu, lokasi, dan beri ulasan di Google.">
+<meta property="og:image" content="https://nokensoft.github.io/pazto/assets/img/og-image.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#C9933A', light: '#E2B76A', dark: '#A87525' },
+        char: { DEFAULT: '#3A3638', dark: '#262224', light: '#57524F' },
+        cream: { DEFAULT: '#F7F2EA', dark: '#EDE4D6' },
+      },
+      fontFamily: {
+        display: ['"Archivo Black"', 'sans-serif'],
+        sans: ['Nunito', 'sans-serif'],
+        brand: ['Montserrat', 'sans-serif'],
+      },
+    },
+  },
+};
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/js/all.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+</head>
+<body class="bg-cream text-char font-sans antialiased" x-data>
+
+<header x-data="{ open: false, scrolled: false }" @scroll.window="scrolled = window.scrollY > 20"
+  :class="scrolled ? 'bg-char-dark/95 shadow-lg backdrop-blur' : 'bg-char-dark/70 backdrop-blur-sm'"
+  class="fixed inset-x-0 top-0 z-50 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 h-16 lg:h-20 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3" aria-label="Pazto Specialty Coffee">
+      <img src="assets/img/logo.svg" alt="" class="h-10 w-10 lg:h-12 lg:w-12">
+      <span class="leading-none">
+        <span class="block font-brand font-medium text-white tracking-[0.35em] text-lg lg:text-xl">PAZTO</span>
+        <span class="block text-gold text-[10px] lg:text-xs tracking-wider mt-1">Specialty Coffee</span>
+      </span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 font-extrabold text-sm uppercase tracking-wider"><a href="index.html" class="nav-link text-gold">Beranda</a><a href="menu.html" class="nav-link text-white/80 hover:text-gold">Menu</a><a href="tentang.html" class="nav-link text-white/80 hover:text-gold">Tentang</a><a href="galeri.html" class="nav-link text-white/80 hover:text-gold">Galeri</a><a href="kontak.html" class="nav-link text-white/80 hover:text-gold">Kontak</a></nav>
+    <div class="hidden md:block">
+      <a href="menu.html" class="btn-gold text-sm"><i class="fa-solid fa-mug-hot"></i> Lihat Menu</a>
+    </div>
+    <button @click="open = !open" class="md:hidden text-white text-2xl w-10 h-10" aria-label="Buka menu">
+      <span x-show="!open"><i class="fa-solid fa-bars"></i></span><span x-show="open" x-cloak><i class="fa-solid fa-xmark"></i></span>
+    </button>
+  </div>
+  <div x-show="open" x-transition.opacity @click.outside="open = false" class="md:hidden bg-char-dark px-6 pb-6" x-cloak>
+    <a href="index.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-gold">Beranda</a><a href="menu.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Menu</a><a href="tentang.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Tentang</a><a href="galeri.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Galeri</a><a href="kontak.html" class="block py-3 text-lg font-extrabold border-b border-white/10 text-white">Kontak</a>
+    <a href="menu.html" class="btn-gold w-full justify-center mt-5"><i class="fa-solid fa-mug-hot"></i> Lihat Menu</a>
+  </div>
+</header>
+<main>
+<!-- HERO -->
+<section class="relative min-h-[100svh] flex items-center bg-char-dark overflow-hidden">
+  <img src="assets/img/interior.jpg" alt="Interior Pazto Specialty Coffee" class="absolute inset-0 w-full h-full object-cover opacity-40">
+  <div class="absolute inset-0 bg-gradient-to-r from-char-dark via-char-dark/80 to-char-dark/20"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 pt-28 pb-20 grid lg:grid-cols-2 gap-12 items-center w-full">
+    <div>
+      <span class="pill"><i class="fa-solid fa-location-dot mr-1"></i> <span x-text="$store.site.s('kota','Timika, Papua Tengah')"></span></span>
+      <h1 class="font-display text-white uppercase text-5xl sm:text-6xl lg:text-8xl leading-[0.9] mt-6">
+        Specialty<br><span class="text-gold">Coffee</span><br>&amp; Kitchen
+      </h1>
+      <p class="text-white/80 text-lg lg:text-xl mt-6 max-w-xl" x-text="$store.site.s('tagline','Specialty Coffee, Rasa yang Bikin Pulang Lagi')"></p>
+      <div class="flex flex-wrap gap-3 mt-8">
+        <a href="menu.html" class="btn-gold"><i class="fa-solid fa-mug-hot"></i> Lihat Menu</a>
+        <a :href="$store.site.s('google_maps')" target="_blank" rel="noopener" class="btn-outline"><i class="fa-solid fa-location-arrow"></i> Petunjuk Arah</a>
+      </div>
+      <div class="flex items-center gap-6 mt-10 text-white/70 text-sm">
+        <span class="flex items-center gap-2"><i class="fa-regular fa-clock text-gold"></i> <span x-text="$store.site.s('jam_buka')"></span></span>
+      </div>
+    </div>
+    <div class="hidden lg:flex justify-end">
+      <div class="relative">
+        <div class="absolute -inset-6 rounded-[2.5rem] border-2 border-gold/40 rotate-3"></div>
+        <img src="assets/img/signage.jpg" alt="Papan nama Pazto Coffee" class="relative w-[30rem] h-[36rem] object-cover rounded-[2rem] shadow-2xl">
+        <div class="absolute -left-10 bottom-10 bg-white rounded-2xl p-4 shadow-xl flex items-center gap-3">
+          <img src="assets/img/logo-dark.svg" class="w-12 h-12" alt="">
+          <div><p class="font-display text-char">Manual Brew</p><p class="text-sm text-char-light">V60 · Japanese · Aeropress</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#signature" class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/60 animate-bounce" aria-label="Gulir"><i class="fa-solid fa-chevron-down text-xl"></i></a>
+</section>
+
+<!-- MARQUEE -->
+<div class="bg-gold text-white py-4 overflow-hidden">
+  <div class="marquee font-display uppercase text-xl gap-10 whitespace-nowrap">
+    <template x-for="n in 2">
+      <div class="flex gap-10 pr-10">
+        <span>Signature</span><i class="fa-solid fa-mug-hot"></i><span>Classic Coffee</span><i class="fa-solid fa-mug-hot"></i><span>Artisan</span><i class="fa-solid fa-mug-hot"></i><span>Manual Brew</span><i class="fa-solid fa-mug-hot"></i><span>Matcha</span><i class="fa-solid fa-mug-hot"></i><span>Tea &amp; Mocktail</span><i class="fa-solid fa-mug-hot"></i><span>Main Course</span><i class="fa-solid fa-mug-hot"></i><span>Pizza Lodenta</span><i class="fa-solid fa-mug-hot"></i>
+      </div>
+    </template>
+  </div>
+</div>
+
+<!-- SIGNATURE / UNGGULAN -->
+<section id="signature" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+      <div>
+        <span class="pill">Favorit Pelanggan</span>
+        <h2 class="section-title text-4xl lg:text-6xl mt-4">Menu <span class="accent">Andalan</span></h2>
+      </div>
+      <a href="menu.html" class="btn-dark self-start md:self-auto">Menu Lengkap <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6 mt-12">
+      <template x-for="item in $store.site.featured.filter(i => i.gambar).slice(0, 8)" :key="item.nama">
+        <article class="bg-white rounded-3xl overflow-hidden card-hover">
+          <div class="aspect-square overflow-hidden bg-cream-dark"><img :src="item.gambar" :alt="item.nama" class="w-full h-full object-cover" loading="lazy"></div>
+          <div class="p-4 lg:p-5">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-gold" x-text="item.kategori"></p>
+            <h3 class="font-extrabold text-lg leading-tight mt-1" x-text="item.nama"></h3>
+            <p class="font-display text-char mt-2" x-text="item.harga ? $store.site.rupiah(item.harga) : ((item.hot ? $store.site.rupiah(item.hot) : $store.site.rupiah(item.iced)))"></p>
+          </div>
+        </article>
+      </template>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO -->
+<template x-for="promo in $store.site.activePromo" :key="promo.judul">
+  <section class="pb-20 lg:pb-28">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="relative rounded-[2rem] overflow-hidden bg-char grid md:grid-cols-2">
+        <div class="p-8 lg:p-14 flex flex-col justify-center dots">
+          <span class="pill pill-gold self-start" x-text="promo.label || 'Promo'"></span>
+          <h2 class="font-display text-white uppercase text-5xl lg:text-7xl mt-5" x-text="promo.judul"></h2>
+          <p class="text-white/80 text-xl mt-2" x-text="promo.subjudul"></p>
+          <div class="flex items-end gap-4 mt-8">
+            <div class="bg-white/10 rounded-2xl px-5 py-3">
+              <p class="text-white/60 text-sm">Hanya</p>
+              <p class="font-display text-gold text-3xl" x-text="$store.site.rupiah(promo.harga)"></p>
+            </div>
+            <p class="text-white/70 pb-3"><i class="fa-regular fa-calendar text-gold mr-1"></i> <span x-text="promo.periode"></span></p>
+          </div>
+        </div>
+        <img :src="promo.gambar" :alt="promo.judul" class="w-full h-72 md:h-full object-cover">
+      </div>
+    </div>
+  </section>
+</template>
+
+<!-- TENTANG SINGKAT -->
+<section class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+    <div class="grid grid-cols-2 gap-4">
+      <img src="assets/img/barista.jpg" alt="Barista Pazto menyiapkan kopi" class="rounded-3xl h-80 w-full object-cover" loading="lazy">
+      <img src="assets/img/beans.jpg" alt="Biji kopi Nusantara" class="rounded-3xl h-80 w-full object-cover mt-12" loading="lazy">
+    </div>
+    <div>
+      <span class="pill">Tentang Pazto</span>
+      <h2 class="section-title text-4xl lg:text-6xl mt-4">Diseduh dengan <span class="accent">Hati</span></h2>
+      <p class="text-lg text-char-light mt-6">Pazto Specialty Coffee menghadirkan kopi spesialti dari biji Nusantara pilihan, diseduh oleh barista kami dengan espresso dan metode manual brew. Selain kopi, ada matcha, teh, mocktail, hingga makanan hangat untuk menemani obrolan.</p>
+      <div class="grid grid-cols-2 gap-4 mt-8">
+        <div class="bg-cream rounded-2xl p-5"><i class="fa-solid fa-seedling text-gold text-2xl"></i><p class="font-extrabold mt-3">Biji Kopi Nusantara</p><p class="text-sm text-char-light">Toraja, Enrekang, dan lainnya</p></div>
+        <div class="bg-cream rounded-2xl p-5"><i class="fa-solid fa-filter text-gold text-2xl"></i><p class="font-extrabold mt-3">Manual Brew</p><p class="text-sm text-char-light">V60, Japanese, Aeropress, Cold Drip</p></div>
+        <div class="bg-cream rounded-2xl p-5"><i class="fa-solid fa-utensils text-gold text-2xl"></i><p class="font-extrabold mt-3">Main Course</p><p class="text-sm text-char-light">Rice bowl, nasi goreng, pizza</p></div>
+        <div class="bg-cream rounded-2xl p-5"><i class="fa-solid fa-couch text-gold text-2xl"></i><p class="font-extrabold mt-3">Ruang Nyaman</p><p class="text-sm text-char-light">Pas untuk kerja &amp; nongkrong</p></div>
+      </div>
+      <a href="tentang.html" class="btn-dark mt-8">Kenali Kami <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- GALERI SINGKAT -->
+<section class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center">
+      <span class="pill">Suasana</span>
+      <h2 class="section-title text-4xl lg:text-6xl mt-4">Sudut <span class="accent">Pazto</span></h2>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
+      <img src="assets/img/interior.jpg" alt="Ruang duduk" class="rounded-3xl object-cover w-full h-56 md:h-full md:row-span-2" loading="lazy">
+      <img src="assets/img/bar.jpg" alt="Bar kopi" class="rounded-3xl object-cover w-full h-56" loading="lazy">
+      <img src="assets/img/table.jpg" alt="Meja" class="rounded-3xl object-cover w-full h-56" loading="lazy">
+      <img src="assets/img/menu/pizza.jpg" alt="Pizza Lodenta" class="rounded-3xl object-cover w-full h-56 md:h-full md:row-span-2" loading="lazy">
+      <img src="assets/img/menu/cafe-latte.jpg" alt="Cafe latte" class="rounded-3xl object-cover w-full h-56" loading="lazy">
+      <img src="assets/img/signage.jpg" alt="Papan nama" class="rounded-3xl object-cover w-full h-56" loading="lazy">
+    </div>
+    <div class="text-center mt-10"><a href="galeri.html" class="btn-dark">Lihat Galeri <i class="fa-solid fa-images"></i></a></div>
+  </div>
+</section>
+
+<!-- GOOGLE REVIEW CTA -->
+<section class="pb-20 lg:pb-28">
+  <div class="max-w-5xl mx-auto px-5 lg:px-8">
+    <div class="bg-white rounded-[2rem] p-8 lg:p-12 grid md:grid-cols-[auto,1fr,auto] gap-8 items-center shadow-sm border border-cream-dark">
+      <div class="w-20 h-20 rounded-2xl bg-cream flex items-center justify-center text-4xl"><i class="fa-brands fa-google" style="color:#4285F4"></i></div>
+      <div>
+        <div class="text-gold text-xl"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <h2 class="font-display text-2xl lg:text-3xl mt-2">Suka dengan Pazto?</h2>
+        <p class="text-char-light mt-1">Bantu kami dengan ulasan di Google. Ulasanmu sangat berarti bagi kami dan membantu pecinta kopi lain menemukan Pazto.</p>
+      </div>
+      <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="btn-gold whitespace-nowrap"><i class="fa-solid fa-pen"></i> Tulis Ulasan</a>
+    </div>
+  </div>
+</section>
+
+<!-- KUNJUNGI -->
+<section class="bg-char-dark text-white">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2">
+    <div class="px-5 lg:px-8 py-20 lg:py-24">
+      <span class="pill pill-gold">Kunjungi Kami</span>
+      <h2 class="section-title text-4xl lg:text-6xl mt-4 text-white">Sampai Jumpa di <span class="accent">Pazto</span></h2>
+      <ul class="mt-8 space-y-5 text-lg">
+        <li class="flex gap-4"><i class="fa-solid fa-location-dot text-gold mt-1 w-5"></i><span x-text="$store.site.s('alamat','Timika, Papua Tengah')"></span></li>
+        <li class="flex gap-4"><i class="fa-regular fa-clock text-gold mt-1 w-5"></i><span x-text="$store.site.s('jam_buka')"></span></li>
+      </ul>
+      <div class="flex flex-wrap gap-3 mt-8">
+        <a :href="$store.site.s('google_maps')" target="_blank" rel="noopener" class="btn-gold"><i class="fa-solid fa-map-location-dot"></i> Buka Google Maps</a>
+        <a href="kontak.html" class="btn-outline">Kontak</a>
+      </div>
+    </div>
+    <iframe :src="$store.site.s('maps_embed')" class="w-full h-80 lg:h-full min-h-[22rem] grayscale-[40%]" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Peta lokasi Pazto"></iframe>
+  </div>
+</section>
+</main>
+<footer class="bg-char-dark text-white/70">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14 grid gap-10 md:grid-cols-4">
+    <div class="md:col-span-2">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/img/logo.svg" alt="" class="h-14 w-14">
+        <span class="leading-none">
+          <span class="block font-brand font-medium text-white tracking-[0.35em] text-2xl">PAZTO</span>
+          <span class="block text-gold text-xs tracking-wider mt-1">~ Specialty Coffee ~</span>
+        </span>
+      </a>
+      <p class="mt-5 max-w-md">Kopi spesialti, minuman racikan, dan makanan hangat di <span x-text="$store.site.s('kota','Timika')"></span>. Tempat santai untuk ngobrol, kerja, atau sekadar menikmati secangkir kopi.</p>
+      <div class="mt-6">
+<div class="flex gap-3">
+  <template x-if="$store.site.s('instagram')"><a :href="$store.site.s('instagram')" target="_blank" rel="noopener" class="social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></template>
+  <template x-if="$store.site.s('tiktok')"><a :href="$store.site.s('tiktok')" target="_blank" rel="noopener" class="social" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></template>
+  <template x-if="$store.site.s('facebook')"><a :href="$store.site.s('facebook')" target="_blank" rel="noopener" class="social" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></template>
+  <template x-if="$store.site.waLink()"><a :href="$store.site.waLink()" target="_blank" rel="noopener" class="social" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></template>
+  <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="social" aria-label="Google Review"><i class="fa-brands fa-google"></i></a>
+  <a :href="$store.site.s('google_maps')" target="_blank" rel="noopener" class="social" aria-label="Google Maps"><i class="fa-solid fa-location-dot"></i></a>
+</div>
+</div>
+    </div>
+    <div>
+      <h3 class="font-display text-white text-lg mb-4">Jelajahi</h3>
+      <ul class="space-y-2">
+        <li><a href="index.html" class="hover:text-gold">Beranda</a></li><li><a href="menu.html" class="hover:text-gold">Menu</a></li><li><a href="tentang.html" class="hover:text-gold">Tentang</a></li><li><a href="galeri.html" class="hover:text-gold">Galeri</a></li><li><a href="kontak.html" class="hover:text-gold">Kontak</a></li>
+        <li><a href="links.html" class="hover:text-gold">Semua Link</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-display text-white text-lg mb-4">Kunjungi Kami</h3>
+      <p class="flex gap-3"><i class="fa-solid fa-location-dot text-gold mt-1"></i><span x-text="$store.site.s('alamat','Timika, Papua Tengah')"></span></p>
+      <p class="flex gap-3 mt-3"><i class="fa-regular fa-clock text-gold mt-1"></i><span x-text="$store.site.s('jam_buka')"></span></p>
+      <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-5 text-gold font-extrabold hover:underline"><i class="fa-solid fa-star"></i> Beri ulasan di Google</a>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-5 text-sm flex flex-col md:flex-row gap-2 justify-between">
+      <p>&copy; <span x-text="new Date().getFullYear()"></span> Pazto Specialty Coffee. Semua hak dilindungi.</p>
+      <p>Dibuat dengan <i class="fa-solid fa-heart text-gold"></i> untuk pecinta kopi</p>
+    </div>
+  </div>
+</footer>
+
+<a :href="$store.site.waLink() || $store.site.s('instagram')" x-show="$store.site.loaded" target="_blank" rel="noopener"
+  class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-gold text-white text-2xl flex items-center justify-center shadow-xl hover:bg-gold-dark transition"
+  aria-label="Hubungi Pazto">
+  <span x-show="$store.site.waLink()"><i class="fa-brands fa-whatsapp"></i></span><span x-show="!$store.site.waLink()"><i class="fa-brands fa-instagram"></i></span>
+</a>
+
+</body>
+</html>

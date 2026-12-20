@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Link — Pazto Specialty Coffee</title>
+<meta name="description" content="Semua link Pazto Specialty Coffee: menu, Google Review, lokasi, dan media sosial.">
+<meta name="theme-color" content="#3A3638">
+<meta property="og:title" content="Link — Pazto Specialty Coffee">
+<meta property="og:description" content="Semua link Pazto Specialty Coffee: menu, Google Review, lokasi, dan media sosial.">
+<meta property="og:image" content="https://nokensoft.github.io/pazto/assets/img/og-image.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        gold: { DEFAULT: '#C9933A', light: '#E2B76A', dark: '#A87525' },
+        char: { DEFAULT: '#3A3638', dark: '#262224', light: '#57524F' },
+        cream: { DEFAULT: '#F7F2EA', dark: '#EDE4D6' },
+      },
+      fontFamily: {
+        display: ['"Archivo Black"', 'sans-serif'],
+        sans: ['Nunito', 'sans-serif'],
+        brand: ['Montserrat', 'sans-serif'],
+      },
+    },
+  },
+};
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/js/all.min.js"></script>
+<script src="assets/js/app.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
+</head>
+<body class="bg-cream text-char font-sans antialiased" x-data>
+
+<main class="min-h-screen bg-char-dark relative overflow-hidden">
+  <img src="assets/img/interior.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-20">
+  <div class="relative max-w-md mx-auto px-5 py-14 text-center">
+    <img src="assets/img/logo.svg" alt="Pazto" class="w-24 h-24 mx-auto">
+    <p class="font-brand font-medium text-white tracking-[0.4em] text-3xl mt-3">PAZTO</p>
+    <p class="text-gold text-sm tracking-wider">~ Specialty Coffee ~</p>
+    <p class="text-white/70 mt-4" x-text="$store.site.s('kota','Timika, Papua Tengah')"></p>
+    <div class="space-y-3 mt-8 text-left">
+      <a href="index.html" class="link-row"><i class="fa-solid fa-globe"></i><span>Website Pazto</span></a>
+      <a href="menu.html" class="link-row"><i class="fa-solid fa-mug-hot"></i><span>Lihat Menu &amp; Harga</span></a>
+      <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="link-row"><i class="fa-brands fa-google"></i><span>Beri Ulasan di Google</span></a>
+      <a :href="$store.site.s('google_maps')" target="_blank" rel="noopener" class="link-row"><i class="fa-solid fa-location-dot"></i><span>Lokasi di Google Maps</span></a>
+      <template x-if="$store.site.s('instagram')"><a :href="$store.site.s('instagram')" target="_blank" rel="noopener" class="link-row"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a></template>
+      <template x-if="$store.site.s('tiktok')"><a :href="$store.site.s('tiktok')" target="_blank" rel="noopener" class="link-row"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a></template>
+      <template x-if="$store.site.s('facebook')"><a :href="$store.site.s('facebook')" target="_blank" rel="noopener" class="link-row"><i class="fa-brands fa-facebook-f"></i><span>Facebook</span></a></template>
+      <template x-if="$store.site.waLink()"><a :href="$store.site.waLink()" target="_blank" rel="noopener" class="link-row"><i class="fa-brands fa-whatsapp"></i><span>Chat WhatsApp</span></a></template>
+      <template x-if="$store.site.s('gofood')"><a :href="$store.site.s('gofood')" target="_blank" rel="noopener" class="link-row"><i class="fa-solid fa-motorcycle"></i><span>Pesan via GoFood</span></a></template>
+      <template x-if="$store.site.s('grabfood')"><a :href="$store.site.s('grabfood')" target="_blank" rel="noopener" class="link-row"><i class="fa-solid fa-motorcycle"></i><span>Pesan via GrabFood</span></a></template>
+    </div>
+    <p class="text-white/40 text-sm mt-10"><i class="fa-regular fa-clock"></i> <span x-text="$store.site.s('jam_buka')"></span></p>
+  </div>
+</main>
+<style>
+.link-row{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;border-radius:1rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;font-weight:800;transition:all .2s}
+.link-row:hover{background:#C9933A;border-color:#C9933A;transform:translateY(-2px)}
+.link-row i{width:1.5rem;text-align:center;color:#E2B76A;font-size:1.2rem}
+.link-row:hover i{color:#fff}
+</style>
+
+</body>
+</html>

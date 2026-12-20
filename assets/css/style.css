@@ -1,0 +1,48 @@
+[x-cloak] { display: none !important; }
+
+.btn-gold, .btn-outline, .btn-dark {
+  display: inline-flex; align-items: center; gap: .6rem;
+  padding: .85rem 1.5rem; border-radius: 9999px;
+  font-weight: 800; letter-spacing: .02em; transition: all .2s ease;
+}
+.btn-gold { background: #C9933A; color: #fff; }
+.btn-gold:hover { background: #A87525; transform: translateY(-1px); }
+.btn-outline { border: 2px solid rgba(255,255,255,.7); color: #fff; }
+.btn-outline:hover { background: #fff; color: #3A3638; }
+.btn-dark { background: #3A3638; color: #fff; }
+.btn-dark:hover { background: #262224; }
+
+/* label kategori ala menu cetak Pazto */
+.pill {
+  display: inline-block; background: #3A3638; color: #E2B76A;
+  font-weight: 900; padding: .35rem 1.1rem; border-radius: 9999px;
+  font-size: .95rem; letter-spacing: .01em;
+}
+.pill-gold { background: #C9933A; color: #fff; }
+
+.section-title { font-family: "Archivo Black", sans-serif; text-transform: uppercase; line-height: .95; }
+.section-title .accent { color: #C9933A; }
+
+.social {
+  width: 2.6rem; height: 2.6rem; border-radius: 9999px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.08); color: #fff; transition: all .2s;
+}
+.social:hover { background: #C9933A; }
+
+.nav-link { position: relative; padding: .25rem 0; }
+.nav-link::after {
+  content: ""; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0;
+  background: #C9933A; transition: width .2s;
+}
+.nav-link:hover::after { width: 100%; }
+
+.card-hover { transition: transform .25s ease, box-shadow .25s ease; }
+.card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -20px rgba(38,34,36,.45); }
+
+.marquee { display: flex; width: max-content; animation: marquee 35s linear infinite; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+.dots { background-image: radial-gradient(rgba(201,147,58,.25) 1px, transparent 1px); background-size: 18px 18px; }
+
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }
