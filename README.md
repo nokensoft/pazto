@@ -16,7 +16,7 @@ Live: https://nokensoft.github.io/pazto/
 ## Teknologi
 HTML, Tailwind CSS (CDN), Alpine.js, Font Awesome (JS). Tanpa build step.
 
-Font mengikuti menu dan logo: **Archivo Black** (judul tebal seperti "BEVERAGE MENU"),
+Font mengikuti menu dan logo: **Bebas Neue** (heading condensed),
 **Nunito** (label kategori dan teks), **Montserrat** dengan spasi lebar (wordmark "PAZTO").
 Warna: emas `#C9933A`, charcoal `#3A3638`, cream `#F7F2EA`.
 

@@ -28,7 +28,7 @@
 <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = {
@@ -40,7 +40,7 @@ tailwind.config = {
         cream: { DEFAULT: '#F7F2EA', dark: '#EDE4D6' },
       },
       fontFamily: {
-        display: ['"Archivo Black"', 'sans-serif'],
+        display: ['"Bebas Neue"', 'sans-serif'],
         sans: ['Nunito', 'sans-serif'],
         brand: ['Montserrat', 'sans-serif'],
       },
@@ -87,7 +87,7 @@ tailwind.config = {
   <div class="relative max-w-7xl mx-auto px-5 lg:px-8 pt-28 pb-20 grid lg:grid-cols-2 gap-12 items-center w-full">
     <div>
       <span class="pill"><i class="fa-solid fa-location-dot mr-1"></i> <span x-text="$store.site.s('kota','Timika, Papua Tengah')"></span></span>
-      <h1 class="font-display text-white uppercase text-5xl sm:text-6xl lg:text-8xl leading-[0.9] mt-6">
+      <h1 class="font-display text-white uppercase text-7xl sm:text-8xl lg:text-9xl leading-[0.88] mt-6">
         Specialty<br><span class="text-gold">Coffee</span><br>&amp; Kitchen
       </h1>
       <p class="text-white/80 text-lg lg:text-xl mt-6 max-w-xl" x-text="$store.site.s('tagline','Specialty Coffee, Rasa yang Bikin Pulang Lagi')"></p>
@@ -105,7 +105,7 @@ tailwind.config = {
         <img src="./assets/img/signage.jpg" alt="Papan nama Pazto Coffee" class="relative w-[30rem] h-[36rem] object-cover rounded-[2rem] shadow-2xl">
         <div class="absolute -left-10 bottom-10 bg-white rounded-2xl p-4 shadow-xl flex items-center gap-3">
           <img src="./assets/img/logo-dark.svg" class="w-12 h-12" alt="">
-          <div><p class="font-display text-char">Manual Brew</p><p class="text-sm text-char-light">V60 · Japanese · Aeropress</p></div>
+          <div><p class="font-extrabold text-char">Manual Brew</p><p class="text-sm text-char-light">V60 · Japanese · Aeropress</p></div>
         </div>
       </div>
     </div>
@@ -115,7 +115,7 @@ tailwind.config = {
 
 <!-- MARQUEE -->
 <div class="bg-gold text-white py-4 overflow-hidden">
-  <div class="marquee font-display uppercase text-xl gap-10 whitespace-nowrap">
+  <div class="marquee font-display uppercase text-3xl gap-10 whitespace-nowrap">
     <template x-for="n in 2">
       <div class="flex gap-10 pr-10">
         <span>Signature</span><i class="fa-solid fa-mug-hot"></i><span>Classic Coffee</span><i class="fa-solid fa-mug-hot"></i><span>Artisan</span><i class="fa-solid fa-mug-hot"></i><span>Manual Brew</span><i class="fa-solid fa-mug-hot"></i><span>Matcha</span><i class="fa-solid fa-mug-hot"></i><span>Tea &amp; Mocktail</span><i class="fa-solid fa-mug-hot"></i><span>Main Course</span><i class="fa-solid fa-mug-hot"></i><span>Pizza Lodenta</span><i class="fa-solid fa-mug-hot"></i>
@@ -130,7 +130,7 @@ tailwind.config = {
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
       <div>
         <span class="pill">Favorit Pelanggan</span>
-        <h2 class="section-title text-4xl lg:text-6xl mt-4">Menu <span class="accent">Andalan</span></h2>
+        <h2 class="section-title text-5xl lg:text-7xl mt-4">Menu <span class="accent">Andalan</span></h2>
       </div>
       <a href="./menu/" class="btn-dark self-start md:self-auto">Menu Lengkap <i class="fa-solid fa-arrow-right"></i></a>
     </div>
@@ -141,7 +141,7 @@ tailwind.config = {
           <div class="p-4 lg:p-5">
             <p class="text-xs font-extrabold uppercase tracking-wider text-gold" x-text="item.kategori"></p>
             <h3 class="font-extrabold text-lg leading-tight mt-1" x-text="item.nama"></h3>
-            <p class="font-display text-char mt-2" x-text="item.harga ? $store.site.rupiah(item.harga) : ((item.hot ? $store.site.rupiah(item.hot) : $store.site.rupiah(item.iced)))"></p>
+            <p class="font-black text-char mt-2" x-text="item.harga ? $store.site.rupiah(item.harga) : ((item.hot ? $store.site.rupiah(item.hot) : $store.site.rupiah(item.iced)))"></p>
           </div>
         </article>
       </template>
@@ -156,12 +156,12 @@ tailwind.config = {
       <div class="relative rounded-[2rem] overflow-hidden bg-char grid md:grid-cols-2">
         <div class="p-8 lg:p-14 flex flex-col justify-center dots">
           <span class="pill pill-gold self-start" x-text="promo.label || 'Promo'"></span>
-          <h2 class="font-display text-white uppercase text-5xl lg:text-7xl mt-5" x-text="promo.judul"></h2>
+          <h2 class="font-display text-white uppercase text-6xl lg:text-8xl mt-5" x-text="promo.judul"></h2>
           <p class="text-white/80 text-xl mt-2" x-text="promo.subjudul"></p>
           <div class="flex items-end gap-4 mt-8">
             <div class="bg-white/10 rounded-2xl px-5 py-3">
               <p class="text-white/60 text-sm">Hanya</p>
-              <p class="font-display text-gold text-3xl" x-text="$store.site.rupiah(promo.harga)"></p>
+              <p class="font-display text-gold text-4xl" x-text="$store.site.rupiah(promo.harga)"></p>
             </div>
             <p class="text-white/70 pb-3"><i class="fa-regular fa-calendar text-gold mr-1"></i> <span x-text="promo.periode"></span></p>
           </div>
@@ -181,7 +181,7 @@ tailwind.config = {
     </div>
     <div>
       <span class="pill">Tentang Pazto</span>
-      <h2 class="section-title text-4xl lg:text-6xl mt-4">Diseduh dengan <span class="accent">Hati</span></h2>
+      <h2 class="section-title text-5xl lg:text-7xl mt-4">Diseduh dengan <span class="accent">Hati</span></h2>
       <p class="text-lg text-char-light mt-6">Pazto Specialty Coffee menghadirkan kopi spesialti dari biji Nusantara pilihan, diseduh oleh barista kami dengan espresso dan metode manual brew. Selain kopi, ada matcha, teh, mocktail, hingga makanan hangat untuk menemani obrolan.</p>
       <div class="grid grid-cols-2 gap-4 mt-8">
         <div class="bg-cream rounded-2xl p-5"><i class="fa-solid fa-seedling text-gold text-2xl"></i><p class="font-extrabold mt-3">Biji Kopi Nusantara</p><p class="text-sm text-char-light">Toraja, Enrekang, dan lainnya</p></div>
@@ -199,7 +199,7 @@ tailwind.config = {
   <div class="max-w-7xl mx-auto px-5 lg:px-8">
     <div class="text-center">
       <span class="pill">Suasana</span>
-      <h2 class="section-title text-4xl lg:text-6xl mt-4">Sudut <span class="accent">Pazto</span></h2>
+      <h2 class="section-title text-5xl lg:text-7xl mt-4">Sudut <span class="accent">Pazto</span></h2>
     </div>
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
       <img src="./assets/img/tampak-depan.jpg" alt="Tampak depan Pazto" class="rounded-3xl object-cover w-full h-56 md:h-full md:row-span-2" loading="lazy">
@@ -220,7 +220,7 @@ tailwind.config = {
       <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="block bg-white rounded-2xl border-2 border-cream-dark p-2 w-36 mx-auto md:mx-0"><img :src="$store.site.asset($store.site.s('google_review_qr','./assets/img/qr-google-review.png'))" alt="QR code Google Review Pazto" class="w-full"><p class="text-[11px] font-extrabold text-center text-char-light mt-1"><i class="fa-brands fa-google"></i> Scan untuk review</p></a>
       <div>
         <div class="text-gold text-xl"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-        <h2 class="font-display text-2xl lg:text-3xl mt-2">Bantu Kami dengan Google Review</h2>
+        <h2 class="font-display text-3xl lg:text-4xl mt-2">Bantu Kami dengan Google Review</h2>
         <p class="text-char-light mt-1">Scan QR code ini atau klik tombol Tulis Ulasan. Ulasanmu sangat berarti bagi kami dan membantu pecinta kopi lain menemukan Pazto.</p>
       </div>
       <a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="btn-gold whitespace-nowrap"><i class="fa-solid fa-pen"></i> Tulis Ulasan</a>
@@ -233,7 +233,7 @@ tailwind.config = {
   <div class="max-w-7xl mx-auto grid lg:grid-cols-2">
     <div class="px-5 lg:px-8 py-20 lg:py-24">
       <span class="pill pill-gold">Kunjungi Kami</span>
-      <h2 class="section-title text-4xl lg:text-6xl mt-4 text-white">Sampai Jumpa di <span class="accent">Pazto</span></h2>
+      <h2 class="section-title text-5xl lg:text-7xl mt-4 text-white">Sampai Jumpa di <span class="accent">Pazto</span></h2>
       <ul class="mt-8 space-y-5 text-lg">
         <li class="flex gap-4"><i class="fa-solid fa-location-dot text-gold mt-1 w-5"></i><span x-text="$store.site.s('alamat','Timika, Papua Tengah')"></span></li>
         <li class="flex gap-4"><i class="fa-regular fa-clock text-gold mt-1 w-5"></i><span x-text="$store.site.s('jam_buka')"></span></li>

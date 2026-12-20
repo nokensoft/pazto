@@ -28,7 +28,7 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Montserrat:wght@400;500;600&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = {
@@ -40,7 +40,7 @@ tailwind.config = {
         cream: { DEFAULT: '#F7F2EA', dark: '#EDE4D6' },
       },
       fontFamily: {
-        display: ['"Archivo Black"', 'sans-serif'],
+        display: ['"Bebas Neue"', 'sans-serif'],
         sans: ['Nunito', 'sans-serif'],
         brand: ['Montserrat', 'sans-serif'],
       },
@@ -91,7 +91,7 @@ tailwind.config = {
         <li aria-current="page">Kontak</li>
       </ol>
     </nav>
-    <h1 class="font-display text-white text-4xl sm:text-5xl lg:text-7xl mt-5 uppercase leading-[0.95]">Hubungi <span class="text-gold">Kami</span></h1>
+    <h1 class="font-display text-white text-6xl sm:text-7xl lg:text-9xl mt-5 uppercase leading-[0.9]">Hubungi <span class="text-gold">Kami</span></h1>
     <p class="text-white/75 text-lg mt-5 max-w-2xl">Datang langsung, kirim pesan, atau tinggalkan ulasan. Kami senang mendengar darimu.</p>
   </div>
 </section>
@@ -99,9 +99,9 @@ tailwind.config = {
 <section class="py-16 lg:py-24">
   <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-8">
     <div class="space-y-5">
-      <div class="bg-white rounded-3xl p-7 flex gap-5"><div class="w-12 h-12 rounded-2xl bg-char text-gold flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-location-dot"></i></div><div><h3 class="font-display text-lg">Alamat</h3><p class="text-char-light mt-1" x-text="$store.site.s('alamat','Timika, Papua Tengah')"></p><a :href="$store.site.s('google_maps')" target="_blank" rel="noopener" class="text-gold font-extrabold inline-flex items-center gap-2 mt-2 hover:underline">Petunjuk arah <i class="fa-solid fa-arrow-right"></i></a></div></div>
-      <div class="bg-white rounded-3xl p-7 flex gap-5"><div class="w-12 h-12 rounded-2xl bg-char text-gold flex items-center justify-center text-xl shrink-0"><i class="fa-regular fa-clock"></i></div><div><h3 class="font-display text-lg">Jam Buka</h3><p class="text-char-light mt-1" x-text="$store.site.s('jam_buka')"></p></div></div>
-      <div class="bg-white rounded-3xl p-7 flex gap-5"><div class="w-12 h-12 rounded-2xl bg-char text-gold flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-share-nodes"></i></div><div class="flex-1"><h3 class="font-display text-lg">Media Sosial</h3>
+      <div class="bg-white rounded-3xl p-7 flex gap-5"><div class="w-12 h-12 rounded-2xl bg-char text-gold flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-location-dot"></i></div><div><h3 class="font-display text-2xl">Alamat</h3><p class="text-char-light mt-1" x-text="$store.site.s('alamat','Timika, Papua Tengah')"></p><a :href="$store.site.s('google_maps')" target="_blank" rel="noopener" class="text-gold font-extrabold inline-flex items-center gap-2 mt-2 hover:underline">Petunjuk arah <i class="fa-solid fa-arrow-right"></i></a></div></div>
+      <div class="bg-white rounded-3xl p-7 flex gap-5"><div class="w-12 h-12 rounded-2xl bg-char text-gold flex items-center justify-center text-xl shrink-0"><i class="fa-regular fa-clock"></i></div><div><h3 class="font-display text-2xl">Jam Buka</h3><p class="text-char-light mt-1" x-text="$store.site.s('jam_buka')"></p></div></div>
+      <div class="bg-white rounded-3xl p-7 flex gap-5"><div class="w-12 h-12 rounded-2xl bg-char text-gold flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-share-nodes"></i></div><div class="flex-1"><h3 class="font-display text-2xl">Media Sosial</h3>
         <div class="flex flex-wrap gap-3 mt-3">
           <template x-if="$store.site.s('instagram')"><a :href="$store.site.s('instagram')" target="_blank" rel="noopener" class="btn-dark text-sm"><i class="fa-brands fa-instagram"></i> Instagram</a></template>
           <template x-if="$store.site.s('tiktok')"><a :href="$store.site.s('tiktok')" target="_blank" rel="noopener" class="btn-dark text-sm"><i class="fa-brands fa-tiktok"></i> TikTok</a></template>
@@ -111,7 +111,7 @@ tailwind.config = {
           <template x-if="$store.site.s('grabfood')"><a :href="$store.site.s('grabfood')" target="_blank" rel="noopener" class="btn-dark text-sm"><i class="fa-solid fa-motorcycle"></i> GrabFood</a></template>
         </div></div></div>
       <div class="bg-char rounded-3xl p-7 text-white grid sm:grid-cols-[1fr,auto] gap-5 items-center">
-        <div><div class="text-gold"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><h3 class="font-display text-xl mt-2">Bantu Kami dengan Google Review</h3><p class="text-white/70 mt-1">Ceritakan pengalamanmu di Pazto. Hanya butuh satu menit.</p></div>
+        <div><div class="text-gold"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><h3 class="font-display text-3xl mt-2">Bantu Kami dengan Google Review</h3><p class="text-white/70 mt-1">Ceritakan pengalamanmu di Pazto. Hanya butuh satu menit.</p></div>
         <div class="flex flex-col items-center gap-3"><img :src="$store.site.asset($store.site.s('google_review_qr','../assets/img/qr-google-review.png'))" alt="QR code Google Review Pazto" class="w-32 rounded-xl bg-white p-1"><a :href="$store.site.s('google_review')" target="_blank" rel="noopener" class="btn-gold whitespace-nowrap"><i class="fa-brands fa-google"></i> Tulis Ulasan</a></div>
       </div>
     </div>
