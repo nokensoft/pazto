@@ -24,6 +24,7 @@
 <meta name="twitter:description" content="Daftar menu dan harga Pazto Specialty Coffee Timika: signature, classic coffee, artisan, manual brew, matcha, tea, mocktail, main course, dan pizza.">
 <meta name="twitter:image" content="https://nokensoft.github.io/pazto/assets/img/og-menu.jpg">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://nokensoft.github.io/pazto/"}, {"@type": "ListItem", "position": 2, "name": "Menu", "item": "https://nokensoft.github.io/pazto/menu/"}]}</script>
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -82,8 +83,14 @@ tailwind.config = {
 <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-28 bg-char-dark overflow-hidden">
   <img src="../assets/img/menu-boards.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-30">
   <div class="absolute inset-0 bg-gradient-to-t from-char-dark via-char-dark/60 to-transparent"></div>
-  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
-    <span class="pill">Beverage &amp; Food</span>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 flex flex-col items-center text-center">
+    <nav aria-label="Breadcrumb">
+      <ol class="pill inline-flex items-center gap-2">
+        <li><a href="../" class="text-white/80 hover:text-gold"><i class="fa-solid fa-house text-xs"></i> Beranda</a></li>
+        <li aria-hidden="true" class="text-white/40"><i class="fa-solid fa-chevron-right text-[10px]"></i></li>
+        <li aria-current="page">Menu</li>
+      </ol>
+    </nav>
     <h1 class="font-display text-white text-4xl sm:text-5xl lg:text-7xl mt-5 uppercase leading-[0.95]">Our <span class="text-gold">Menu</span></h1>
     <p class="text-white/75 text-lg mt-5 max-w-2xl">Semua harga dalam Rupiah (K = ribu). Pilih kategori atau cari menu favoritmu.</p>
   </div>
