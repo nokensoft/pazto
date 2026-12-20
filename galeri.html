@@ -41,7 +41,7 @@ tailwind.config = {
 <body class="bg-cream text-char font-sans antialiased" x-data>
 
 <header x-data="{ open: false, scrolled: false }" @scroll.window="scrolled = window.scrollY > 20"
-  :class="scrolled ? 'bg-char-dark/95 shadow-lg backdrop-blur' : 'bg-char-dark/70 backdrop-blur-sm'"
+  :class="scrolled ? 'is-scrolled bg-char-dark/95 shadow-lg backdrop-blur' : 'bg-char-dark/80 backdrop-blur-sm'"
   class="fixed inset-x-0 top-0 z-50 transition-colors duration-300">
   <div class="max-w-7xl mx-auto px-5 lg:px-8 h-16 lg:h-20 flex items-center justify-between">
     <a href="index.html" class="flex items-center gap-3" aria-label="Pazto Specialty Coffee">

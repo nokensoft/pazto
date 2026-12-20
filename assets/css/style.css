@@ -46,3 +46,7 @@
 .dots { background-image: radial-gradient(rgba(201,147,58,.25) 1px, transparent 1px); background-size: 18px 18px; }
 
 @media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }
+
+/* Navbar selalu berlatar gelap agar teks navigasi putih tetap terbaca saat di-scroll */
+header.fixed { background-color: rgba(38,34,36,.85); }
+header.fixed.is-scrolled { background-color: rgba(38,34,36,.97); box-shadow: 0 10px 30px -15px rgba(0,0,0,.6); }
